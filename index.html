@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ro.ZA Bistrô — Arraial d'Ajuda | Reserve sua mesa</title>
+<meta name="description" content="Gastronomia contemporânea com sabores da Bahia na Praça da Igreja, Arraial d'Ajuda. Reserve sua mesa, veja o cardápio e como chegar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#07182e;--navy2:#0b2340;--blue:#1746a0;--cream:#f6ead6;--cream2:#efe0c6;--gold:#c9a35c;--ink:#14233a;--muted:#5b6a80;--radius:22px}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',system-ui,sans-serif;background:var(--navy);color:var(--cream);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.wrap{max-width:480px;margin:0 auto;padding:0 20px}
+/* HERO */
+.hero{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero-img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;object-position:center 38%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,24,46,.42) 0%,rgba(7,24,46,.05) 34%,rgba(7,24,46,.72) 72%,var(--navy) 100%)}
+.hero-top{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:20px}
+.pill{display:inline-flex;align-items:center;gap:7px;background:rgba(7,24,46,.55);backdrop-filter:blur(10px);border:1px solid rgba(246,234,214,.28);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:500}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:#7ee2a0;box-shadow:0 0 0 0 rgba(126,226,160,.7);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(126,226,160,0)}100%{box-shadow:0 0 0 0 rgba(126,226,160,0)}}
+.hero-body{position:relative;z-index:2;padding:0 20px 34px;max-width:480px;margin:0 auto;width:100%}
+.logo{font-family:'Fraunces',serif;font-size:clamp(64px,19vw,92px);line-height:.95;font-weight:560;letter-spacing:.01em}
+.logo .za{color:var(--gold)}
+.logo-sub{display:flex;align-items:center;gap:14px;margin:6px 0 18px;font-size:15px;letter-spacing:.55em;text-transform:uppercase;color:var(--cream2)}
+.logo-sub::before,.logo-sub::after{content:"";height:1px;flex:0 0 34px;background:var(--gold)}
+.tagline{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(21px,6vw,26px);line-height:1.3;font-weight:400;max-width:19ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+.meta span{background:rgba(246,234,214,.1);border:1px solid rgba(246,234,214,.22);backdrop-filter:blur(8px);border-radius:999px;padding:7px 13px;font-size:13.5px}
+.meta b{color:var(--gold);font-weight:600}
+.cta-main{display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#e7c47e,var(--gold));color:#241a05;font-weight:700;font-size:18px;padding:19px;border-radius:999px;box-shadow:0 18px 40px rgba(201,163,92,.35);transition:transform .25s}
+.cta-main:active{transform:scale(.98)}
+.cta-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.cta-ghost{display:flex;align-items:center;justify-content:center;gap:8px;background:rgba(246,234,214,.08);border:1px solid rgba(246,234,214,.3);backdrop-filter:blur(10px);font-weight:600;font-size:16px;padding:16px;border-radius:999px;transition:background .25s,transform .25s}
+.cta-ghost:active{transform:scale(.98)}
+/* SECTIONS */
+section{padding:52px 0 8px}
+.eyebrow{color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;margin-bottom:12px}
+h2{font-family:'Fraunces',serif;font-size:clamp(30px,8.5vw,38px);line-height:1.12;font-weight:540;margin-bottom:14px}
+.lead{color:#c9d4e6;font-size:16.5px;line-height:1.65;font-weight:300}
+.dish{position:relative;border-radius:var(--radius);overflow:hidden;margin-top:26px;aspect-ratio:4/5}
+.dish img{width:100%;height:112%;object-fit:cover}
+.dish figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 22px 22px;background:linear-gradient(transparent,rgba(7,24,46,.92))}
+.dish h3{font-family:'Fraunces',serif;font-size:27px;font-weight:560}
+.dish p{color:#d8e2f0;font-size:14.5px;line-height:1.55;margin-top:5px;font-weight:300}
+.cards{display:grid;gap:12px;margin-top:26px}
+.card{display:flex;gap:16px;align-items:flex-start;background:linear-gradient(160deg,rgba(246,234,214,.07),rgba(246,234,214,.02));border:1px solid rgba(246,234,214,.14);border-radius:var(--radius);padding:20px;transition:transform .3s,border-color .3s}
+.card:active{transform:scale(.985)}
+.card .ic{flex:0 0 46px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(201,163,92,.16);color:var(--gold)}
+.card h3{font-size:17.5px;font-weight:600;margin-bottom:4px}
+.card p{color:#b9c7dc;font-size:14.5px;line-height:1.55;font-weight:300}
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 20px 10px;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}
+.gallery figure{flex:0 0 82%;scroll-snap-align:center;border-radius:var(--radius);overflow:hidden;position:relative;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figcaption{position:absolute;left:16px;bottom:14px;background:rgba(7,24,46,.65);backdrop-filter:blur(8px);padding:7px 13px;border-radius:999px;font-size:13px}
+.info{background:var(--cream);color:var(--ink);border-radius:28px;padding:30px 24px;margin-top:26px}
+.info h2{color:var(--navy)}
+.info .row{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-top:1px solid #e2d3b4;font-size:15.5px}
+.info .row span{color:var(--muted)}
+.info .row b{text-align:right;font-weight:600}
+.info .btn{display:flex;justify-content:center;gap:9px;background:var(--blue);color:#fff;font-weight:700;font-size:16.5px;padding:17px;border-radius:999px;margin-top:20px}
+.quote{font-family:'Fraunces',serif;font-style:italic;font-size:23px;line-height:1.45;text-align:center;padding:10px 6px 0}
+.quote-src{text-align:center;color:#93a7c4;font-size:13.5px;margin-top:14px}
+footer{padding:44px 20px 150px;text-align:center;color:#7d92b2;font-size:13.5px;line-height:1.7}
+footer .flogo{font-family:'Fraunces',serif;font-size:30px;color:var(--cream)}
+/* FLOATING BAR */
+.bar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:14px;background:rgba(7,24,46,.72);backdrop-filter:blur(16px);border:1px solid rgba(246,234,214,.22);border-radius:999px;padding:10px 16px;box-shadow:0 20px 44px rgba(0,0,0,.45)}
+.bar a{width:52px;height:52px;flex:0 0 52px;border-radius:50%;display:grid;place-items:center;background:rgba(246,234,214,.1);color:var(--cream);transition:transform .25s}
+.bar a:active{transform:scale(.92)}
+.bar a.wa{width:64px;height:64px;flex-basis:64px;background:#25d366;color:#06351a;box-shadow:0 12px 28px rgba(37,211,102,.4)}
+svg{display:block}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pill .dot{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="hero-img" src="assets/fachada.webp" alt="Fachada do Ro.ZA Bistrô à noite, na Praça da Igreja em Arraial d'Ajuda">
+  <div class="hero-top">
+    <span class="pill"><span class="dot"></span><span id="open-state">Todos os dias · 14h–23h</span></span>
+    <span class="pill">★ <b>4,9</b>&nbsp;TripAdvisor</span>
+  </div>
+  <div class="hero-body">
+    <div class="logo reveal">Ro<span class="za">.ZA</span></div>
+    <div class="logo-sub reveal">Bistrô</div>
+    <p class="tagline reveal">Gastronomia contemporânea com sabores da Bahia, na Praça da Igreja.</p>
+    <div class="meta reveal">
+      <span>Arraial d'Ajuda · BA</span>
+      <span>Chef <b>@cheffeijao</b></span>
+      <span><b>1.876</b> avaliações</span>
+    </div>
+    <a class="cta-main reveal" href="https://wa.me/5573998647240?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20reservar%20uma%20mesa%20no%20Ro.ZA%20Bistr%C3%B4.">Reservar minha mesa</a>
+    <div class="cta-row reveal">
+      <a class="cta-ghost" href="https://roza-bistro.goomer.app/menu">Ver cardápio</a>
+      <a class="cta-ghost" href="https://www.google.com/maps/search/?api=1&query=Ro.ZA+Bistr%C3%B4+Restaurante+Arraial+d%27Ajuda">Como chegar</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="wrap">
+  <p class="eyebrow reveal">A experiência</p>
+  <h2 class="reveal">Sentar à mesa sem pressa, no coração de Arraial</h2>
+  <p class="lead reveal">Um convite para brindar, compartilhar e viver o clima da Praça da Igreja — cozinha contemporânea e frutos do mar, carta de vinhos e drinks, e a atmosfera que fez do Ro.ZA uma referência da vila.</p>
+  <figure class="dish reveal">
+    <img class="parallax" src="assets/risoto.jpg" alt="Risoto Dubai do Ro.ZA Bistrô, com lagosta e caviar" loading="lazy">
+    <figcaption>
+      <h3>Risoto Dubai</h3>
+      <p>O prato-destaque da casa: lagosta, champagne, caviar mujol e lâminas de ouro 24k, criado pelo chef após uma viagem a Dubai.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="wrap">
+  <p class="eyebrow reveal">Da cozinha e do bar</p>
+  <h2 class="reveal">Sabores que contam a Bahia</h2>
+  <div class="cards">
+    <article class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg></div><div><h3>Contemporânea &amp; frutos do mar</h3><p>Ingredientes frescos e locais com técnica sofisticada — da burrata artesanal ao risoto de tomate confit.</p></div></article>
+    <article class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg></div><div><h3>Vinhos, drinks e cervejas</h3><p>Carta ampla para acompanhar o ritmo da mesa, do primeiro brinde à sobremesa.</p></div></article>
+    <article class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg></div><div><h3>Música na atmosfera</h3><p>A trilha acompanha a noite e completa a experiência na Praça da Igreja.</p></div></article>
+    <article class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg></div><div><h3>Travellers' Choice 2026</h3><p>Nota 4,9 de 5 no TripAdvisor, com 1.876 avaliações de viajantes.</p></div></article>
+  </div>
+</section>
+
+<div class="gallery" aria-label="Fotos do Ro.ZA Bistrô">
+  <figure><img src="assets/brinde.webp" alt="Brinde com vinho em frente ao Ro.ZA Bistrô" loading="lazy"><figcaption>Brinde na praça</figcaption></figure>
+  <figure><img src="assets/fachada.webp" alt="Fachada iluminada do Ro.ZA Bistrô" loading="lazy"><figcaption>Praça da Igreja, nº 86</figcaption></figure>
+  <figure><img src="assets/risoto.jpg" alt="Risoto Dubai" loading="lazy"><figcaption>Risoto Dubai</figcaption></figure>
+</div>
+
+<section class="wrap">
+  <p class="quote reveal">“Simplesmente maravilhoso. A comida incrível de deliciosa, o lugar é uma graça. Super recomendo.”</p>
+  <p class="quote-src reveal">Avaliação verificada no TripAdvisor</p>
+
+  <div class="info reveal">
+    <p class="eyebrow">Visite</p>
+    <h2>Reserve sua noite</h2>
+    <div class="row"><span>Onde</span><b>Praça da Igreja, Arraial d'Ajuda — BA</b></div>
+    <div class="row"><span>Quando</span><b>Todos os dias · 14h às 23h</b></div>
+    <div class="row"><span>Reservas</span><b>WhatsApp (73) 99864-7240</b></div>
+    <a class="btn" href="https://wa.me/5573998647240?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Ro.ZA%20Bistr%C3%B4.">Chamar no WhatsApp</a>
+    <a class="btn" style="background:transparent;color:var(--blue);border:2px solid var(--blue)" href="https://rozabistro.com.br">Site oficial</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="flogo">Ro.ZA <span style="color:var(--gold)">Bistrô</span></div>
+  <p>@rozabistro · Praça da Igreja, Arraial d'Ajuda — BA<br>Todos os dias, 14h–23h</p>
+</footer>
+
+<nav class="bar" aria-label="Ações rápidas">
+  <a href="https://www.google.com/maps/search/?api=1&query=Ro.ZA+Bistr%C3%B4+Restaurante+Arraial+d%27Ajuda" aria-label="Como chegar pelo Google Maps">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+  </a>
+  <a class="wa" href="https://wa.me/5573998647240?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Ro.ZA%20Bistr%C3%B4." aria-label="Reservar pelo WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.1Z"/></svg>
+  </a>
+  <a href="https://www.instagram.com/rozabistro" aria-label="Instagram do Ro.ZA Bistrô">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
+  </a>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+// Live open/closed state from the profile hours (daily 14h–23h, America/Bahia)
+(function(){
+  try{
+    var now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Bahia'}));
+    var h=now.getHours()+now.getMinutes()/60, el=document.getElementById('open-state');
+    el.textContent=(h>=14&&h<23)?'Aberto agora · até 23h':'Todos os dias · 14h–23h';
+  }catch(e){}
+})();
+// GSAP choreography, fully skipped under reduced motion
+(function(){
+  if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  gsap.registerPlugin(ScrollTrigger);
+  var mm=gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: no-preference)',function(){
+    gsap.from('.hero-img',{scale:1.14,duration:2.4,ease:'power2.out'});
+    gsap.to('.hero-img',{yPercent:10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.from('.hero .reveal',{y:34,autoAlpha:0,duration:1,stagger:.11,ease:'power3.out',delay:.15});
+    gsap.utils.toArray('main .reveal, footer').forEach(function(el){
+      gsap.from(el,{y:36,autoAlpha:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}});
+    });
+    gsap.to('.parallax',{yPercent:-9,ease:'none',scrollTrigger:{trigger:'.dish',start:'top bottom',end:'bottom top',scrub:true}});
+    gsap.from('.bar',{y:90,autoAlpha:0,duration:.9,ease:'back.out(1.5)',delay:.7});
+    gsap.to('.bar a.wa',{scale:1.07,duration:1.1,yoyo:true,repeat:-1,ease:'sine.inOut',delay:1.8});
+  });
+})();
+</script>
+</body>
+</html>
